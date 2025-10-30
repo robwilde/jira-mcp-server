@@ -1,0 +1,12 @@
+# Project-specific Jira MCP Server Configuration
+# Copy this file to your project root as .env.jira
+
+# Jira instance URL
+JIRA_HOST=https://your-company.atlassian.net
+
+# Jira credentials
+JIRA_EMAIL=your-email@company.com
+JIRA_API_TOKEN=your-api-token-here
+
+# Default project key (optional)
+JIRA_DEFAULT_PROJECT=PROJ

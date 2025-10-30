@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "jira": {
+      "command": "python",
+      "args": [
+        "-m",
+        "jira_mcp.server"
+      ],
+      "env": {
+        "JIRA_HOST": "https://your-company.atlassian.net",
+        "JIRA_EMAIL": "your-email@company.com",
+        "JIRA_API_TOKEN": "your-api-token-here",
+        "JIRA_DEFAULT_PROJECT": "PROJ"
+      }
+    }
+  }
+}

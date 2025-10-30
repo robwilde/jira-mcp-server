@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "jira-prod": {
+      "command": "python",
+      "args": [
+        "-m",
+        "jira_mcp.server"
+      ],
+      "env": {
+        "JIRA_HOST": "https://prod-company.atlassian.net",
+        "JIRA_EMAIL": "your-email@company.com",
+        "JIRA_API_TOKEN": "your-prod-api-token",
+        "JIRA_DEFAULT_PROJECT": "LXP"
+      }
+    },
+    "jira-staging": {
+      "command": "python",
+      "args": [
+        "-m",
+        "jira_mcp.server"
+      ],
+      "env": {
+        "JIRA_HOST": "https://staging-company.atlassian.net",
+        "JIRA_EMAIL": "your-email@company.com",
+        "JIRA_API_TOKEN": "your-staging-api-token",
+        "JIRA_DEFAULT_PROJECT": "LXL"
+      }
+    }
+  }
+}
