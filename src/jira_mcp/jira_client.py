@@ -78,11 +78,11 @@ class JiraClient:
                 },
                 "assignee": {
                     "name": issue.fields.assignee.displayName,
-                    "email": issue.fields.assignee.emailAddress
+                    "email": getattr(issue.fields.assignee, 'emailAddress', None)
                 } if issue.fields.assignee else None,
                 "reporter": {
                     "name": issue.fields.reporter.displayName,
-                    "email": issue.fields.reporter.emailAddress
+                    "email": getattr(issue.fields.reporter, 'emailAddress', None)
                 } if issue.fields.reporter else None,
                 "priority": {
                     "name": issue.fields.priority.name,
@@ -166,7 +166,7 @@ class JiraClient:
                     "id": comment.id,
                     "author": {
                         "name": comment.author.displayName,
-                        "email": comment.author.emailAddress
+                        "email": getattr(comment.author, 'emailAddress', None)
                     },
                     "body": comment.body,
                     "created": comment.created,
